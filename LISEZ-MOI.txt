@@ -1,0 +1,10 @@
+EPS COORD — PACK GITHUB
+
+1. Décompresser le ZIP.
+2. Déposer tous les fichiers à la racine du dépôt (index.html, gestion.html, sw.js, manifest.webmanifest et les icônes).
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Ouvrir l'adresse HTTPS indiquée par GitHub.
+
+index.html : calendrier de référence déjà préchargé (créneaux extraits de la programmation, filtres, alertes).
+gestion.html : module de gestion paramétrable, import/export, transports et doléances. Les deux modules ne sont pas synchronisés ; les données de gestion sont locales au navigateur.
+Le classeur d'origine n'est pas inclus et n'est pas modifié. Les données préchargées contiennent les noms des enseignants et les horaires des classes. Ne publier sur un dépôt public qu'avec l'accord de l'établissement ; sinon utiliser un hébergement institutionnel à accès restreint. Aucun compte utilisateur ou contrôle d'accès serveur n'est fourni.
